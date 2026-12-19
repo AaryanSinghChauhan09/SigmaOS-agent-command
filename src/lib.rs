@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+#![forbid(unsafe_code)]
 //! Command-oriented coding agents
 //!
 //! Subsystem component of SigmaOS following core architectural principles:
