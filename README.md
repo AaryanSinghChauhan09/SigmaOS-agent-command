@@ -1,6 +1,6 @@
 # SigmaOS-agent-command
 
-GitHub description is a placeholder; component scope remains unclassified.
+oriented coding agents.
 
 - **Category:** System Services
 - **Engine:** service_daemon
