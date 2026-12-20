@@ -1,6 +1,6 @@
 # SigmaOS-agent-command
 
-GitHub description is a placeholder; component scope remains unclassified.
+Command-oriented coding agents component for SigmaOS.
 
 ## Overview
 

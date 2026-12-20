@@ -1,6 +1,6 @@
 # SigmaOS-agent-command
 
-oriented coding agents.
+Command-oriented coding agents for SigmaOS.
 
 - **Category:** System Services
 - **Engine:** service_daemon
