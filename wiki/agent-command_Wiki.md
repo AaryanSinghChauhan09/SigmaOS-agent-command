@@ -1,6 +1,6 @@
 # SigmaOS-agent-command Component Wiki
 
-GitHub description is a placeholder; component scope remains unclassified
+Scaffold stub — consolidated into SigmaOS-herdr
 
 ## Component contract
 
